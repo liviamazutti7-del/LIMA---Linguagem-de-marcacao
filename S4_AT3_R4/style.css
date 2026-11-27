@@ -1,0 +1,218 @@
+
+/* 1. CONFIGURAÇÕES GERAIS */
+
+body {
+    /* Define a fonte dos textos */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Define a cor de fundo da página */
+    background-color: #f5f5f5;
+
+    /* Define a cor dos textos */
+    color: #333333;
+
+    /* Remove a margem padrão */
+    margin: 0;
+}
+
+
+/* 2. CABEÇALHO */
+
+.cabecalho {
+    /* Cor de fundo vermelha */
+    background-color: #a71919;
+
+    /* Cor dos textos */
+    color: white;
+
+    /* Espaçamento interno */
+    padding: 20px;
+}
+
+/* Centraliza o título principal */
+h1 {
+    text-align: center;
+}
+
+
+/* 3. LINKS E MENU */
+
+a {
+    /* Cor dos links */
+    color: #630d0d;
+
+    /* Remove o sublinhado */
+    text-decoration: none;
+}
+
+/* Menu de navegação */
+nav {
+        color: #460707;
+
+}
+
+
+/* 4. SEÇÕES */
+
+section {
+    /* Fundo branco */
+    background-color: white;
+
+    /* Espaçamento interno */
+    padding: 20px;
+
+    /* Espaço entre as seções */
+    margin: 20px;
+}
+
+/* Títulos das seções */
+section h2 {
+    /* Cor vermelha */
+    color: #a71919;
+
+    /* Linha abaixo do título */
+    border-bottom: 2px solid #e6b3b3;
+
+    /* Espaço abaixo do título */
+    padding-bottom: 8px;
+}
+
+/* Títulos menores */
+section h3 {
+    color: #7f1414;
+}
+
+
+/* 5. IMAGENS */
+
+#categorias img {
+    /* Largura das imagens */
+    width: 180px;
+
+    /* Altura das imagens */
+    height: 180px;
+
+    /* Borda das imagens */
+    border: 2px solid #a71919;
+
+    /* Arredonda as bordas */
+    border-radius: 10px;
+
+    /* Espaçamento ao redor das imagens */
+    margin: 10px;
+}
+
+
+/* 6. LISTAS */
+
+section ul,
+section ol {
+    /* Espaço à esquerda das listas */
+    padding-left: 25px;
+}
+
+/* Espaço entre os itens */
+section li {
+    margin-bottom: 8px;
+}
+
+
+/* 7. GLOSSÁRIO */
+
+#glossario dt {
+    /* Cor dos termos */
+    color: #a71919;
+
+    /* Espaço acima dos termos */
+    margin-top: 15px;
+}
+
+#glossario dd {
+    /* Espaço à esquerda das definições */
+    margin-left: 20px;
+}
+
+
+/* 8. TABELAS */
+
+table {
+    /* Ocupa toda a largura */
+    width: 100%;
+
+    /* Junta as bordas */
+    border-collapse: collapse;
+}
+
+/* Células das tabelas */
+th,
+td {
+    /* Borda */
+    border: 1px solid #cccccc;
+
+    /* Espaçamento interno */
+    padding: 10px;
+
+    /* Centraliza os textos */
+    text-align: center;
+}
+
+/* Cabeçalho das tabelas */
+th {
+    /* Fundo vermelho */
+    background-color: #a71919;
+
+    /* Texto branco */
+    color: white;
+}
+
+/* Título das tabelas */
+caption {
+    /* Texto em negrito */
+    font-weight: bold;
+
+    /* Cor vermelha */
+    color: #a71919;
+
+    /* Espaço */
+    padding: 10px;
+}
+
+/* Rodapé das tabelas */
+tfoot td {
+    /* Fundo vermelho claro */
+    background-color: #f3dddd;
+
+    /* Cor do texto */
+    color: #7f1414;
+}
+
+
+/* 9. ARTIGOS */
+
+article {
+    /* Espaço abaixo dos artigos */
+    margin-bottom: 20px;
+
+    /* Borda à esquerda */
+    border-left: 4px solid #a71919;
+
+    /* Espaço interno à esquerda */
+    padding-left: 15px;
+}
+
+
+/* 10. RODAPÉ */
+
+footer {
+    /* Fundo vermelho */
+    background-color: #a71919;
+
+    /* Texto branco */
+    color: white;
+
+    /* Centraliza os textos */
+    text-align: center;
+
+    /* Espaçamento interno */
+    padding: 20px;
+}

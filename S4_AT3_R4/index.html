@@ -1,0 +1,608 @@
+
+<!DOCTYPE html>
+<!-- DOCTYPE informa ao navegador que estamos usando HTML5 -->
+<html lang="pt-BR">
+<!-- lang indica que o conteúdo da página está em português brasileiro -->
+
+<head>
+    <!-- HEAD: guarda configurações e informações da página -->
+
+    <!-- Permite que acentos e caracteres especiais sejam exibidos corretamente -->
+    <meta charset="UTF-8">
+
+    <!-- Faz a página se adaptar à largura da tela do celular ou computador -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descrição que informa aos mecanismos de busca sobre o conteúdo da página -->
+    <meta name="description" content="Catálogo de artigos esportivos da SportZone">
+
+    <!-- TITLE: nome que aparece na aba do navegador -->
+    <title>SportZone | Catálogo Esportivo</title>
+
+    <!-- LINK: conecta o HTML ao arquivo CSS, que cuida da aparência -->
+    <!-- rel indica o tipo de relação e href indica o caminho do arquivo -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- BODY: contém tudo aquilo que será exibido na página -->
+
+    <!-- HEADER: cabeçalho da página, contendo apresentação e navegação -->
+    <header class="cabecalho">
+
+        <!-- H1: título principal da página -->
+        <h1>SportZone</h1>
+
+        <!-- H2: subtítulo, com menor importância que o H1 -->
+        <h2>Seu esporte, seu ritmo!</h2>
+
+        <!-- P: cria um parágrafo de texto -->
+        <p>
+            Encontre equipamentos, roupas e acessórios
+            para praticar seu esporte favorito.
+        </p>
+
+        <!-- NAV: identifica uma área de navegação -->
+        <nav>
+
+            <!-- UL: cria uma lista não ordenada, ou seja, sem numeração -->
+            <ul class="menu">
+
+                <!-- LI: representa cada item da lista -->
+                <!-- A: cria um link -->
+                <!-- HREF: indica o destino do link -->
+                <!-- O # indica que o destino é uma seção com aquele ID -->
+
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#glossario">Glossário</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#detalhes">Detalhes</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN: agrupa o conteúdo principal da página -->
+    <main>
+
+        <!-- SECTION: cria uma seção de conteúdo -->
+        <!-- ID: cria um identificador único que pode ser usado nos links -->
+
+        <!-- SEÇÃO DE CATEGORIAS -->
+        <section id="categorias">
+
+            <!-- H2: título da seção -->
+            <h2>Categorias de Produtos</h2>
+
+            <p>
+                Confira nossas categorias e encontre
+                os equipamentos ideais para sua prática esportiva.
+            </p>
+
+            <!-- H3: título de uma categoria dentro da seção -->
+
+            <!-- CATEGORIA FUTEBOL -->
+            <h3>Futebol</h3>
+
+            <!-- IMG: insere uma imagem na página -->
+            <!-- SRC: indica o caminho da imagem -->
+            <!-- ALT: descreve a imagem para acessibilidade e caso ela não carregue -->
+
+            <!-- A pasta imagens está no mesmo nível que o index.html -->
+            <!-- Por isso usamos imagens/nome-do-arquivo -->
+
+            <img src="imagens/bola.jpg"
+                 alt="Bola de futebol">
+
+            <img src="imagens/Chuteira.jpg"
+                 alt="Chuteira de futebol">
+
+            <img src="imagens/caneleira.jpg"
+                 alt="Caneleira de futebol">
+
+            <!-- UL: cria uma lista sem numeração -->
+            <ul>
+                <li>Bolas</li>
+                <li>Chuteiras</li>
+                <li>Caneleiras</li>
+            </ul>
+
+            <!-- CATEGORIA VESTUÁRIO -->
+            <h3>Vestuário Esportivo</h3>
+
+            <!-- Imagens de produtos da categoria vestuário -->
+            <img src="imagens/Camisetas.jpg"
+                 alt="Camisetas esportivas">
+
+            <img src="imagens/Shorts.jpg"
+                 alt="Shorts esportivos">
+
+            <img src="imagens/Meias.jpg"
+                 alt="Meias esportivas">
+
+            <!-- Lista dos produtos dessa categoria -->
+            <ul>
+                <li>Camisetas</li>
+                <li>Shorts</li>
+                <li>Meias</li>
+            </ul>
+
+            <!-- CATEGORIA ACESSÓRIOS -->
+            <h3>Acessórios</h3>
+
+            <!-- Imagens dos acessórios -->
+            <img src="imagens/Luvas.jpg"
+                 alt="Luvas esportivas">
+
+            <img src="imagens/Elasticos.jpg"
+                 alt="Elásticos para exercícios">
+
+            <!-- Lista dos acessórios -->
+            <ul>
+                <li>Luvas</li>
+                <li>Elásticos</li>
+            </ul>
+
+            <!-- CATEGORIA CALÇADOS -->
+            <h3>Calçados</h3>
+
+            <!-- Imagem de calçado -->
+            <img src="imagens/Tênis .jpg"
+                 alt="Tênis esportivo">
+
+            <!-- Lista da categoria -->
+            <ul>
+                <li>Tênis para atividades esportivas</li>
+            </ul>
+
+        </section>
+
+        <!-- SEÇÃO DE LISTAS -->
+        <section id="listas">
+
+            <h2>Modalidades Esportivas</h2>
+
+            <!-- UL: lista não ordenada -->
+            <!-- As listas podem possuir outras listas dentro delas -->
+            <!-- Isso é chamado de lista aninhada -->
+
+            <ul>
+
+                <!-- LI: item principal da lista -->
+                <li>Futebol
+
+                    <!-- UL dentro de LI: cria subcategorias -->
+                    <ul>
+                        <li>Bolas</li>
+                        <li>Chuteiras</li>
+                        <li>Caneleiras</li>
+                    </ul>
+
+                </li>
+
+                <li>Corrida
+
+                    <!-- Subcategorias de corrida -->
+                    <ul>
+                        <li>Tênis</li>
+                        <li>Meias</li>
+                    </ul>
+
+                </li>
+
+                <li>Academia
+
+                    <!-- Subcategorias de academia -->
+                    <ul>
+                        <li>Luvas</li>
+                        <li>Elásticos</li>
+                        <li>Roupas esportivas</li>
+                    </ul>
+
+                </li>
+
+            </ul>
+
+            <!-- OL: cria uma lista ordenada, com números -->
+            <!-- É utilizada quando os itens possuem uma sequência -->
+
+            <h3>Como escolher seu equipamento?</h3>
+
+            <ol>
+                <li>Escolha o esporte que deseja praticar.</li>
+                <li>Identifique os equipamentos necessários.</li>
+                <li>Verifique o tamanho e o material.</li>
+                <li>Compare os preços.</li>
+                <li>Escolha o produto ideal.</li>
+            </ol>
+
+        </section>
+
+        <!-- SEÇÃO DO GLOSSÁRIO -->
+        <section id="glossario">
+
+            <h2>Glossário Esportivo</h2>
+
+            <!-- DL: cria uma lista de termos e suas definições -->
+            <dl>
+
+                <!-- DT: indica o termo que será explicado -->
+                <dt><strong>Conforto</strong></dt>
+
+                <!-- DD: apresenta a definição do termo -->
+                <dd>
+                    Característica que permite realizar
+                    atividades físicas com comodidade.
+                </dd>
+
+                <!-- Outro termo do glossário -->
+                <dt><strong>Durabilidade</strong></dt>
+                <dd>
+                    Capacidade de um equipamento de
+                    resistir ao uso durante determinado tempo.
+                </dd>
+
+                <dt><strong>Performance</strong></dt>
+                <dd>
+                    Desempenho durante a prática esportiva.
+                </dd>
+
+                <dt><strong>Flexibilidade</strong></dt>
+                <dd>
+                    Capacidade de movimentação e adaptação
+                    de materiais ou do corpo.
+                </dd>
+
+            </dl>
+
+        </section>
+
+        <!-- SEÇÃO DO CATÁLOGO -->
+        <section id="catalogo">
+
+            <h2>Catálogo de Produtos</h2>
+
+            <p>
+                Confira nossos produtos, preços e disponibilidade.
+            </p>
+
+            <!-- TABLE: cria uma tabela -->
+            <!-- BORDER: atributo antigo que define borda -->
+            <!-- WIDTH: define a largura da tabela -->
+            <!-- CELLPADDING: espaço interno das células -->
+            <!-- CELLSPACING: espaço entre as células -->
+
+            <!-- Esses atributos são usados aqui como demonstração -->
+            <!-- Em HTML moderno, o CSS é preferido para estilização -->
+
+            <table border="1"
+                   width="100%"
+                   cellpadding="10"
+                   cellspacing="0">
+
+                <!-- CAPTION: título ou descrição da tabela -->
+                <caption>Produtos SportZone</caption>
+
+                <!-- THEAD: agrupa o cabeçalho da tabela -->
+                <thead>
+
+                    <!-- TR: cria uma linha -->
+                    <tr>
+
+                        <!-- TH: célula de cabeçalho -->
+                        <!-- TH indica que a célula tem função de título -->
+                        <th>Produto</th>
+                        <th>Categoria</th>
+                        <th>Descrição</th>
+                        <th>Preço</th>
+                        <th>Disponibilidade</th>
+
+                    </tr>
+
+                </thead>
+
+                <!-- TBODY: agrupa as linhas de conteúdo da tabela -->
+                <tbody>
+
+                    <!-- Cada TR representa uma linha da tabela -->
+                    <!-- TD: célula comum, que contém os dados -->
+
+                    <tr>
+                        <td>Bola de Futebol</td>
+                        <td>Futebol</td>
+                        <td>Bola para partidas e treinamentos</td>
+                        <td>R$ 120,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Chuteira</td>
+                        <td>Futebol</td>
+                        <td>Calçado para prática de futebol</td>
+                        <td>R$ 250,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Caneleira</td>
+                        <td>Futebol</td>
+                        <td>Proteção para as pernas</td>
+                        <td>R$ 45,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Camiseta</td>
+                        <td>Vestuário</td>
+                        <td>Camiseta esportiva confortável</td>
+                        <td>R$ 80,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Shorts</td>
+                        <td>Vestuário</td>
+                        <td>Shorts para atividades físicas</td>
+                        <td>R$ 65,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Meias</td>
+                        <td>Vestuário</td>
+                        <td>Meias esportivas</td>
+                        <td>R$ 30,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Luvas</td>
+                        <td>Acessórios</td>
+                        <td>Luvas para proteção e aderência</td>
+                        <td>R$ 55,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Elásticos</td>
+                        <td>Acessórios</td>
+                        <td>Elásticos para exercícios</td>
+                        <td>R$ 35,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tênis</td>
+                        <td>Calçados</td>
+                        <td>Tênis para atividades esportivas</td>
+                        <td>R$ 300,00</td>
+                        <td>Disponível</td>
+                    </tr>
+
+                </tbody>
+
+                <!-- TFOOT: agrupa o rodapé da tabela -->
+                <tfoot>
+
+                    <tr>
+
+                        <!-- COLSPAN: mescla várias células horizontalmente -->
+                        <!-- colspan="5" faz a célula ocupar 5 colunas -->
+                        <td colspan="5">
+                            Consulte a loja para verificar
+                            condições e ofertas.
+                        </td>
+
+                    </tr>
+
+                </tfoot>
+
+            </table>
+
+        </section>
+
+        <!-- SEÇÃO DE DETALHES E MESCLAGEM DE CÉLULAS -->
+        <section id="detalhes">
+
+            <h2>Detalhes dos Produtos</h2>
+
+            <p>
+                Veja alguns detalhes de produtos
+                e suas características.
+            </p>
+
+            <!-- TABELA PARA DEMONSTRAR ROWSPAN E VALIGN -->
+
+            <table border="1"
+                   width="100%"
+                   cellpadding="10"
+                   cellspacing="0">
+
+                <thead>
+
+                    <tr>
+                        <th>Categoria</th>
+                        <th>Produto</th>
+                        <th>Características</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <!-- ROWSPAN: mescla células verticalmente -->
+                    <!-- rowspan="2" faz a célula ocupar duas linhas -->
+                    <!-- VALIGN: atributo antigo que controla alinhamento vertical -->
+                    <!-- middle centraliza o conteúdo verticalmente -->
+
+                    <tr>
+
+                        <td rowspan="2" valign="middle">
+                            Futebol
+                        </td>
+
+                        <td>Bola</td>
+
+                        <td>
+                            Resistente e adequada para partidas.
+                        </td>
+
+                    </tr>
+
+                    <!-- A célula Futebol não é repetida -->
+                    <!-- Porque já ocupa esta segunda linha com ROWSPAN -->
+
+                    <tr>
+
+                        <td>Chuteira</td>
+
+                        <td>
+                            Calçado para prática esportiva.
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Vestuário</td>
+                        <td>Camiseta</td>
+
+                        <td>
+                            Tecido leve e confortável.
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <!-- EXEMPLO DE TABELA DENTRO DE OUTRA TABELA -->
+            <!-- O objetivo é demonstrar o uso de tabelas aninhadas -->
+
+            <h3>Comparação de tamanhos</h3>
+
+            <!-- Tabela externa -->
+            <table border="1"
+                   width="100%"
+                   cellpadding="10"
+                   cellspacing="0">
+
+                <tr>
+                    <th>Produto</th>
+                    <th>Informações</th>
+                </tr>
+
+                <tr>
+
+                    <td>Meias</td>
+
+                    <td>
+
+                        <!-- Tabela interna, colocada dentro de uma TD -->
+                        <table border="1"
+                               width="100%"
+                               cellpadding="5"
+                               cellspacing="0">
+
+                            <tr>
+                                <th>Tamanho</th>
+                                <th>Indicação</th>
+                            </tr>
+
+                            <tr>
+                                <td>P</td>
+                                <td>Pequeno</td>
+                            </tr>
+
+                            <tr>
+                                <td>M</td>
+                                <td>Médio</td>
+                            </tr>
+
+                            <tr>
+                                <td>G</td>
+                                <td>Grande</td>
+                            </tr>
+
+                        </table>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- SEÇÃO SOBRE A LOJA -->
+        <section id="sobre">
+
+            <h2>Sobre a SportZone</h2>
+
+            <!-- ARTICLE: conteúdo independente dentro da página -->
+            <!-- Pode representar um texto, notícia ou conteúdo temático -->
+
+            <article>
+
+                <h3>Missão</h3>
+
+                <p>
+                    Oferecer produtos esportivos de qualidade,
+                    incentivando a prática de esportes
+                    e hábitos saudáveis.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Visão</h3>
+
+                <p>
+                    Ser reconhecida como uma loja de referência
+                    em artigos esportivos, atendendo diferentes
+                    modalidades e necessidades.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Valores</h3>
+
+                <p>
+                    Qualidade, respeito, responsabilidade,
+                    compromisso e incentivo ao esporte.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER: rodapé da página -->
+    <!-- Contém informações finais do site -->
+
+    <footer>
+
+        <!-- P: parágrafo -->
+        <!-- &copy; representa o símbolo de copyright -->
+
+        <p>
+            &copy; 2026 SportZone - Catálogo de Artigos Esportivos.
+        </p>
+
+        <p>
+            Pratique esporte, cuide da sua saúde!
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
