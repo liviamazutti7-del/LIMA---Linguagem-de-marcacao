@@ -1,0 +1,192 @@
+
+/* ESTILO GERAL */
+body {
+    background-color:#cf4796;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* CABEÇALHO */
+#cabecalho-principal {
+    background-color: #842856;
+    color: #cf4796;
+    text-align: center;
+    padding: 30px;
+}
+
+/* CONTEÚDO */
+#conteudo-principal {
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* SEÇÕES */
+section {
+    background-color: rgb(252, 192, 222);
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #cb00a3;
+}
+
+h3 {
+    color: #8c2487;
+}
+
+/* LISTAS */
+.lista-categorias,
+.lista-ranking,
+.glossario-tecnico {
+    line-height: 1.8;
+}
+
+/* TABELAS */
+.tabela-produtos,
+.tabela-suprimentos-pai,
+.tabela-fornecedores-filha {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th,
+td {
+    border: 1px solid #e4aed8;
+    padding: 10px;
+}
+
+th {
+    background-color: #5d124c;
+    color: rgb(220, 136, 195);
+}
+
+caption {
+    color: #660f53;
+    padding: 10px;
+}
+
+/* CORES DAS TABELAS */
+.celula-categoria,
+.celula-produto-fornecedor,
+.linha-destaque {
+    background-color: #c763a9;
+}
+
+.status-estoque {
+    background-color: #bb82ad;
+    color: #540e30;
+}
+
+.status-ultimas-unidades {
+    background-color: #d291c9;
+    color: #562b48;
+}
+
+.status-esgotado {
+    background-color: #f6bce9;
+    color: #991b82;
+}
+
+.celula-tabela-interna {
+    background-color: #f9f1f9;
+}
+
+.custo-destaque {
+    background-color: #fdecf8;
+    color: #5f064c;
+}
+
+/* FORMULÁRIO */
+#secao-cadastro-cliente {
+    background-color: #f8eaf5;
+}
+
+.grupo-campos {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #bf8bb3;
+}
+
+.grupo-campos legend {
+    color: #5d123f;
+    font-weight: bold;
+}
+
+.campo-form {
+    margin-bottom: 15px;
+}
+
+.campo-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+textarea {
+    padding: 8px;
+    border: 1px solid #c09aae;
+    border-radius: 4px;
+    max-width: 100%;
+}
+
+textarea {
+    width: 95%;
+}
+
+.opcao-inline {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+/* BOTÕES */
+.btn-limpar,
+.btn-enviar {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-limpar {
+    background-color: #e8d5e6;
+    color: #3b1e33;
+}
+
+.btn-enviar {
+    background-color: #5d1248;
+    color: rgb(244, 222, 235);
+}
+
+/* RODAPÉ */
+#rodape-principal {
+    background-color: #842856;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* LINHAS */
+.linha-divisoria {
+    border: none;
+    border-top: 1px solid #e1cbd9;
+    margin: 20px 0;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    #conteudo-principal {
+        width: 95%;
+    }
+
+    #cabecalho-principal {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
