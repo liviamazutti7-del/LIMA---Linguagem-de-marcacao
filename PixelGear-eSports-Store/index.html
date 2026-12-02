@@ -1,7 +1,8 @@
 
 <!-- =================================================== -->
 <!-- PROJETO: PixelGear eSports Store -->
-<!-- DESENVOLVEDOR: Lívia eduarda Mazutti Ferreira | TURMA: TDS SENAI 2026 -->
+<!-- DESENVOLVEDOR: Lívia Eduarda Mazutti Ferreira -->
+<!-- TURMA: TDS SENAI 2026 -->
 <!-- =================================================== -->
 
 <!DOCTYPE html>
@@ -12,17 +13,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="PixelGear: PCs gamers, periféricos e acessórios para eSports.">
+        content="PixelGear eSports: PCs gamers, periféricos e acessórios para esportes eletrônicos.">
 
     <title>PixelGear | High Performance Gaming</title>
 
+    <!-- Conexão com as fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
     <!-- Conexão com o arquivo CSS -->
-<!-- Fontes do Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-
-
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -31,342 +33,284 @@
     <!-- Cabeçalho principal -->
     <header>
         <h1>PixelGear eSports</h1>
-        <h2>O Setup dos Seus Sonhos Começa Aqui</h2>
+
+        <p>O Setup dos Seus Sonhos Começa Aqui!</p>
 
         <p>
-            Monte seu <strong>PC Gamer Customizado</strong> com as
-            melhores peças do mercado.<br>
-            Entrega rápida e
-            <em>montagem profissional com cable management</em> inclusa!
+            Monte seu PC Gamer Customizado com os melhores peças do mercado,
+            tecnologia de ponta e montagem profissional com cabos management incluso!
         </p>
     </header>
 
     <hr>
 
-    <!-- Conteúdo principal da loja -->
     <main>
-        <!-- Seção de produto em destaque -->
-        <section>
+
+        <!-- Seção de produtos -->
+        <section class="secao-produtos">
+
             <h2>Produtos em Destaque</h2>
 
-            <article>
-                <h3>PC Beast Edition <sup>v2.0</sup></h3>
+            <div class="produtos">
 
-                <!-- Imagem ilustrativa do produto -->
-                <img
-                    src="https://placehold.co/400x250/121214/A3E635?text=PC+Gamer"
-                    alt="Imagem ilustrativa de um computador gamer">
+                <!-- Produto 1: PC Gamer -->
+                <article class="produto">
+                    <h3>PC Beast Edition v2.0</h3>
 
                     <img
                         src="imagens/pc-gamer.jpg"
-                        alt="Computador gamer de alto desempenho"
->
-                <p>
-                    Equipado com tecnologia <i>Ray Tracing</i> e suporte
-                    a <i>Overclock</i>, para rodar jogos com alto desempenho.
-                </p>
+                        alt="PC Gamer Beast Edition v2.0">
 
-                <h4>Especificações</h4>
+                    <p>
+                        Equipado com tecnologia iRay Tracing e suporte a Overclock,
+                        para rodar jogos com alto desempenho.
+                    </p>
 
-                <p>
-                    Processador Octa-Core<br>
-                    Placa de Vídeo RTX Series<br>
-                    32 GB RAM DDR5<br>
-                    Refrigeração à base de H<sub>2</sub>O
-                </p>
+                    <h4>Especificações</h4>
 
-                <p>
-                    De <del>R$ 8.999,00</del> por
-                    <strong>R$ 6.499,00 no PIX!</strong>
-                </p>
-            </article>
+                    <p>
+                        Processador Octa-Core<br>
+                        Placa de Vídeo RTX Series<br>
+                        32 GB RAM DDR5<br>
+                        Refrigeração à base de H2O
+                    </p>
+
+                    <p>
+                        De <del>R$ 9.999,00</del> por
+                        <strong>R$ 9.499,00 no PIX!</strong>
+                    </p>
+                </article>
+
+                <!-- Produto 2: Monitor -->
+                <article class="produto">
+                    <h3>Monitor Gamer UltraVision</h3>
+
+                    <img
+                        src="imagens/monitor-gamer.jpg"
+                        alt="Monitor Gamer de alta resolução">
+
+                    <p>
+                        Imagens nítidas, cores vibrantes e fluidez
+                        para uma experiência gamer incrível.
+                    </p>
+
+                    <h4>Especificações</h4>
+
+                    <p>
+                        Tela de 27 polegadas<br>
+                        Resolução QHD<br>
+                        Taxa de atualização de 165 Hz
+                    </p>
+
+                    <p>
+                        De <del>R$ 1.899,00</del> por
+                        <strong>R$ 1.499,00 no PIX!</strong>
+                    </p>
+                </article>
+
+                <!-- Produto 3: Gabinete -->
+                <article class="produto">
+                    <h3>Gabinete Gamer RGB</h3>
+
+                    <img
+                        src="imagens/gabinete-gamer.jpg"
+                        alt="Gabinete Gamer com iluminação RGB">
+
+                    <p>
+                        Design moderno, iluminação RGB
+                        e excelente ventilação para seu setup.
+                    </p>
+
+                    <h4>Especificações</h4>
+
+                    <p>
+                        Painel lateral de vidro<br>
+                        Iluminação RGB<br>
+                        Compatível com placas-mãe ATX<br>
+                        Sistema de ventilação otimizado
+                    </p>
+
+                    <p>
+                        De <del>R$ 599,00</del> por
+                        <strong>R$ 449,00 no PIX!</strong>
+                    </p>
+                </article>
+
+                <!-- Produto 4: Teclado -->
+                <article class="produto">
+                    <h3>Teclado Gamer RGB</h3>
+
+                    <img
+                        src="imagens/teclado-gamer.jpg"
+                        alt="Teclado Gamer com iluminação RGB">
+
+                    <p>
+                        Teclas responsivas e iluminação RGB
+                        para deixar seu setup personalizado.
+                    </p>
+
+                    <h4>Especificações</h4>
+
+                    <p>
+                        Teclas mecânicas<br>
+                        Iluminação RGB<br>
+                        Conexão USB
+                    </p>
+
+                    <p>
+                        De <del>R$ 399,00</del> por
+                        <strong>R$ 279,00 no PIX!</strong>
+                    </p>
+                </article>
+
+                <!-- Produto 5: Headset -->
+                <article class="produto">
+                    <h3>Headset Gamer Phantom</h3>
+
+                    <img
+                        src="imagens/headset-gamer.jpg"
+                        alt="Headset Gamer com microfone">
+
+                    <p>
+                        Som imersivo e comunicação clara
+                        para jogar com seus amigos.
+                    </p>
+
+                    <h4>Especificações</h4>
+
+                    <p>
+                        Som estéreo<br>
+                        Microfone integrado<br>
+                        Conexão USB
+                    </p>
+
+                    <p>
+                        De <del>R$ 299,00</del> por
+                        <strong>R$ 199,00 no PIX!</strong>
+                    </p>
+                </article>
+
+                <!-- Produto 6: Mouse -->
+                <article class="produto">
+                    <h3>Mouse Gamer Precision</h3>
+
+                    <img
+                        src="imagens/mouse-gamer.jpg"
+                        alt="Mouse Gamer de alta precisão">
+
+                    <p>
+                        Precisão e agilidade para seus jogos competitivos.
+                    </p>
+
+                    <h4>Especificações</h4>
+
+                    <p>
+                        Sensor óptico<br>
+                        DPI ajustável<br>
+                        Iluminação RGB
+                    </p>
+
+                    <p>
+                        De <del>R$ 199,00</del> por
+                        <strong>R$ 129,00 no PIX!</strong>
+                    </p>
+                </article>
+
+            </div>
         </section>
- 
-<!-- Seção de produtos em destaque -->
-<section>
-    <h2>Produtos em Destaque</h2>
 
-    <div class="produtos">
+        <hr>
 
-        <!-- Produto 1: PC Gamer -->
-        <article class="produto">
-            <h3>PC Beast Edition <sup>v2.0</sup></h3>
+        <!-- Tabela comparativa -->
+        <section class="tabela-produtos">
 
-            <img
-                src="imagens/pc-gamer.jpg"
-                alt="Computador gamer de alto desempenho"
-            >
+            <h2>Tabela de Produtos PixelGear eSports Store</h2>
 
-            <p>
-                Equipado com tecnologia <i>Ray Tracing</i> e suporte
-                a <i>Overclock</i>, para rodar jogos com alto desempenho.
-            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Modelo</th>
+                        <th>Categoria</th>
+                        <th>Especificações</th>
+                        <th>Preço original</th>
+                        <th>Preço no PIX</th>
+                    </tr>
+                </thead>
 
-            <h4>Especificações</h4>
+                <tbody>
 
-            <p>
-                Processador Octa-Core<br>
-                Placa de Vídeo RTX Series<br>
-                32 GB RAM DDR5<br>
-                Refrigeração à base de H<sub>2</sub>O
-            </p>
+                    <tr>
+                        <td>PC Beast Edition v2.0</td>
+                        <td>Computador Gamer</td>
+                        <td>Processador Octa-Core, RTX Series, 32 GB RAM DDR5</td>
+                        <td>R$ 9.999,00</td>
+                        <td>R$ 9.499,00</td>
+                    </tr>
 
-            <p>
-                De <del>R$9.999,00</del> por
-                <strong>R$ 9.499,00 no PIX!</strong>
-            </p>
-        </article>
+                    <tr>
+                        <td>Monitor Gamer UltraVision</td>
+                        <td>Monitor</td>
+                        <td>27 polegadas, resolução QHD, 165 Hz</td>
+                        <td>R$ 1.899,00</td>
+                        <td>R$ 1.499,00</td>
+                    </tr>
 
-        <!-- Produto 2: Monitor Gamer -->
-        <article class="produto">
-            <h3>Monitor Gamer UltraVision</h3>
+                    <tr>
+                        <td>Gabinete Gamer RGB</td>
+                        <td>Gabinete</td>
+                        <td>Painel de vidro, iluminação RGB, compatível com placas-mãe ATX</td>
+                        <td>R$ 599,00</td>
+                        <td>R$ 449,00</td>
+                    </tr>
 
-            <img
-                src="imagens/monitor-gamer.jpg"
-                alt="Monitor gamer de alta resolução"
-            >
+                    <tr>
+                        <td>Teclado Gamer RGB</td>
+                        <td>Teclado</td>
+                        <td>Teclas mecânicas, iluminação RGB, conexão USB</td>
+                        <td>R$ 399,00</td>
+                        <td>R$ 279,00</td>
+                    </tr>
 
-            <p>
-                Imagens nítidas, cores vibrantes e fluidez
-                para uma experiência gamer incrível.
-            </p>
+                    <tr>
+                        <td>Headset Gamer Phantom</td>
+                        <td>Headset</td>
+                        <td>Som estéreo, microfone integrado, conexão USB</td>
+                        <td>R$ 299,00</td>
+                        <td>R$ 199,00</td>
+                    </tr>
 
-            <h4>Especificações</h4>
+                    <tr>
+                        <td>Mouse Gamer Precision</td>
+                        <td>Mouse</td>
+                        <td>Sensor óptico, DPI ajustável, iluminação RGB</td>
+                        <td>R$ 199,00</td>
+                        <td>R$ 129,00</td>
+                    </tr>
 
-            <p>
-                Tela de 27 polegadas<br>
-                Resolução QHD<br>
-                Taxa de atualização de 165 Hz
-            </p>
+                </tbody>
+            </table>
 
-            <p>
-                De <del>R$ 1.899,00</del> por
-                <strong>R$ 1.499,00 no PIX!</strong>
-            </p>
-        </article>
+        </section>
 
-     
-<!-- Produto 3: Gabinete Gamer -->
-<article class="produto">
-    <h3>Gabinete Gamer RGB</h3>
+        <hr>
 
-    <img
-        src="imagens/gabinete-gamer.jpg"
-        alt="Gabinete gamer com iluminação RGB"
-    >
+        <!-- Seção institucional -->
+        <section class="sobre">
 
-    <p>
-        Design moderno, iluminação RGB
-        e excelente ventilação para seu setup.
-    </p>
-
-    <h4>Especificações</h4>
-
-    <p>
-        Painel lateral de vidro<br>
-        Iluminação RGB<br>
-        Compatível com placas-mãe ATX<br>
-        Sistema de ventilação otimizado
-    </p>
-
-    <p>
-        De <del>R$ 599,00</del> por
-        <strong>R$ 449,00 no PIX!</strong>
-    </p>
-</article>
-
-        <!-- Produto 4: Teclado Gamer -->
-        <article class="produto">
-            <h3>Teclado Gamer RGB</h3>
-
-            <img
-                src="imagens/teclado-gamer.jpg"
-                alt="Teclado gamer com iluminação RGB"
-            >
-
-            <p>
-                Teclas responsivas e iluminação RGB
-                para deixar seu setup personalizado.
-            </p>
-
-            <h4>Especificações</h4>
-
-            <p>
-                Teclas mecânicas<br>
-                Iluminação RGB<br>
-                Conexão USB
-            </p>
-
-            <p>
-                De <del>R$ 399,00</del> por
-                <strong>R$ 279,00 no PIX!</strong>
-            </p>
-        </article>
-
-        <!-- Produto 5: Headset Gamer -->
-        <article class="produto">
-            <h3>Headset Gamer Phantom</h3>
-
-            <img
-                src="imagens/headset-gamer.jpg"
-                alt="Headset gamer com microfone"
-            >
-
-            <p>
-                Som imersivo e comunicação clara
-                para jogar com seus amigos.
-            </p>
-
-            <h4>Especificações</h4>
-
-            <p>
-                Som estéreo<br>
-                Microfone integrado<br>
-                Conexão USB
-            </p>
-
-            <p>
-                De <del>R$ 299,00</del> por
-                <strong>R$ 199,00 no PIX!</strong>
-            </p>
-        </article>
-
-        <!-- Produto 6: Mouse Gamer -->
-        <article class="produto">
-            <h3>Mouse Gamer Precision</h3>
-
-            <img
-                src="imagens/mouse-gamer.jpg"
-                alt="Mouse gamer de alta precisão"
-            >
-
-            <p>
-                Precisão e agilidade para seus jogos competitivos.
-            </p>
-
-            <h4>Especificações</h4>
-
-            <p>
-                Sensor óptico<br>
-                DPI ajustável<br>
-                Iluminação RGB
-            </p>
-
-            <p>
-                De <del>R$ 199,00</del> por
-                <strong>R$ 129,00 no PIX!</strong>
-            </p>
-        </article>
-
-    </div>
-</section>
-
-    <hr>
-
-<body>
-    <h1>Tabela de Produtos PixelGear eSports store</h1>
-    <table border="1">
-        <thead>
-            <tr>
-                <th>Modelo</th>
-                <th>Categoria</th>
-                <th>Especificações</th>
-                <th>Preço original</th>
-                <th>Preço no PIX</th>
-            </tr>
-        </thead>
-
-        <body>
-            <!-- Produto 1: PC Gamer -->
-            <tr>
-                <td>PC Beast Edition v2.0</td>
-                <td>Computador Gamer</td>
-                <td>
-                    Processador Octa-Core,
-                    RTX Series, 32 GB RAM DDR5
-                </td>
-                <td>R$ 9.999,00</td>
-                <td>R$ 9.499,00</td>
-            </tr>
-
-            <!-- Produto 2: Monitor Gamer -->
-            <tr>
-                <td>Monitor Gamer UltraVision</td>
-                <td>Monitor</td>
-                <td>
-                    27 polegadas, resolução QHD,
-                    165 Hz
-                </td>
-                <td>R$ 1.899,00</td>
-                <td>R$ 1.499,00</td>
-            </tr>
-
-            <!-- Produto 3: Gabinete Gamer -->
-            <tr>
-                <td>Gabinete Gamer RGB</td>
-                <td>Gabinete</td>
-                <td>
-                    Painel de vidro, iluminação RGB,
-                    compatível com placas-mãe ATX
-                </td>
-                <td>R$ 599,00</td>
-                <td>R$ 449,00</td>
-            </tr>
-
-            <!-- Produto 4: Teclado Gamer -->
-            <tr>
-                <td>Teclado Gamer RGB</td>
-                <td>Teclado</td>
-                <td>
-                    Teclas mecânicas,
-                    iluminação RGB, conexão USB
-                </td>
-                <td>R$ 399,00</td>
-                <td>R$ 279,00</td>
-            </tr>
-
-            <!-- Produto 5: Headset Gamer -->
-            <tr>
-                <td>Headset Gamer Phantom</td>
-                <td>Headset</td>
-                <td>
-                    Som estéreo,
-                    microfone integrado, conexão USB
-                </td>
-                <td>R$ 299,00</td>
-                <td>R$ 199,00</td>
-            </tr>
-
-            <!-- Produto 6: Mouse Gamer -->
-            <tr>
-                <td>Mouse Gamer Precision</td>
-                <td>Mouse</td>
-                <td>
-                    Sensor óptico,
-                    DPI ajustável, iluminação RGB
-                </td>
-                <td>R$ 199,00</td>
-                <td>R$ 129,00</td>
-            </tr>
-        </tbody>
-    </table>
-</section>
-
-
-        <!-- Seção sobre a empresa -->
-        <section>
             <h2>Conheça a PixelGear</h2>
 
             <article>
                 <h3>Nossa Missão</h3>
+
                 <p>
-                    Oferecer computadores, periféricos e acessórios de
-                    qualidade para proporcionar a melhor experiência gamer.
+                    Oferecer computadores, periféricos e acessórios de qualidade
+                    para proporcionar a melhor experiência gamer.
                 </p>
             </article>
 
             <article>
                 <h3>Nossa Visão</h3>
+
                 <p>
                     Ser referência em equipamentos gamers e soluções
                     de alto desempenho para jogadores de todo o Brasil.
@@ -375,155 +319,54 @@
 
             <article>
                 <h3>Nossos Valores</h3>
+
                 <p>
                     Qualidade, inovação, compromisso com os clientes,
                     respeito e paixão pela tecnologia.
                 </p>
             </article>
+
+        </section>
+
+        <!-- Área de contato -->
+        <section class="contato">
+
+            <header>
+                <h2>Entre em contato</h2>
+
+                <p>
+                    Tem dúvidas ou precisa de ajuda?<br>
+                    Estamos aqui para ajudar!
+                </p>
+            </header>
+
+            <p>Entre em contato com a nossa equipe pelo WhatsApp!</p>
+
+            <a
+                class="botao"
+                href="https://wa.me/5511999999999"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Clique aqui
+
+            </a>
+
         </section>
 
     </main>
 
-    <div class="contato">
-
-    <header>
-        <h2>Entre em contato</h2>
-        <p>
-            Tem dúvidas ou precisa de ajuda?<br>
-            Estamos aqui para ajudar!
-
-        </p>
-    </header>
-     
-
-    <p>Entre em contato com a nossa equipe pelo WhatsApp</p>
-
-    <a class="botao"
-       href="https://wa.me/5511999999999"
-       target="_blank"
-       rel="noopener noreferrer">
-        Clique aqui
-    </a>
-    </div>
-</div>
-
-<!-- Área de sugestões e dúvidas -->
-            <div id="area-formulario">
-
-
-                <h3>Envie sua sugestão ou dúvida</h3>
-
-
-                <form id="formulario-contato">
-
-
-                    <label for="duvidas">
-                        Sugestões e dúvidas:
-                    </label>
-
-
-                    <textarea
-                        id="duvidas"
-                        name="duvidas"
-                        placeholder="Digite aqui suas sugestões ou dúvidas..."
-                        rows="10"
-                        cols="100"
-                        required></textarea>
-
-
-                    <!-- Botão de envio -->
-                    <div class="botao-envio">
-
-
-                        <button type="submit" class="btn-enviar">
-                            Enviar mensagem
-                        </button>
-
-
-                    </div>
-
-
-                </form>
-
-
-            </div>
-
-
-
-
-            <!-- Mensagem exibida após o envio -->
-            <p id="mensagem" style="display: none;" aria-live="polite">
-
-
-                Obrigado pelo contato!
-                Sua mensagem foi enviada com sucesso.
-
-
-            </p>
-
-
-        </section>
-
-
-    </main>
-
-
-
-
-    <!-- RODAPÉ -->
-    <footer class="rodape">
-
-
-        <p>
-            &copy; 2026 PixelGear eSports Store.
-            Todos os direitos reservados.
-        </p>
-
-
-    </footer>
-
-
-
-
-    <!-- SCRIPT PARA O ENVIO DO FORMULÁRIO -->
-    <script>
-
-
-        const formulario = document.getElementById("formulario-contato");
-
-
-        formulario.addEventListener("submit", function(event) {
-
-
-            // Impede o recarregamento da página
-            event.preventDefault();
-
-
-            // Esconde a área de sugestões e dúvidas
-            document.getElementById("area-formulario").style.display = "none";
-
-
-            // Exibe a mensagem de confirmação
-            document.getElementById("mensagem").style.display = "block";
-
-
-        });
-
-
-    </script>
-
-
-</body>
-
-
-</html>
-   
     <!-- Rodapé da página -->
     <footer>
+
         <p>
             <i>"Desempenho não é um luxo, é uma necessidade."</i>
         </p>
-        <p><small>PixelGear eSports Store — 2026</small></p>
+
+        <p>
+            <small>PixelGear eSports Store - 2026</small>
+        </p>
+
     </footer>
 
 </body>
